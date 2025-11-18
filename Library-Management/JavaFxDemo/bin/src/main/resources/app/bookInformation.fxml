@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import java.lang.String?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="750.0" prefWidth="1500.0" styleClass="primary-color" stylesheets="@style.css" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.BookInformationController">
+   <top>
+      <HBox prefHeight="100.0" prefWidth="200.0" styleClass="primary-color" stylesheets="@style.css" BorderPane.alignment="CENTER">
+         <children>
+            <JFXButton fx:id="returnButton" onAction="#onReturnButtonClicked" prefHeight="41.0" prefWidth="120.0" text="RETURN" textFill="WHITE">
+               <graphic>
+                  <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="file:/C:/Users/Admin/Documents/Zalo%20Received%20Files/LiMa-System-main/LiMa-System-main/JavaFxDemo/assets/return1.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="15.0" />
+               </font>
+            </JFXButton>
+            <Pane prefWidth="20.0" />
+            <Pane prefHeight="150.0" prefWidth="540.0" />
+            <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="file:/C:/Users/Admin/Documents/Zalo%20Received%20Files/LiMa-System-main/LiMa-System-main/JavaFxDemo/assets/logo.png" />
+               </image>
+            </ImageView>
+            <Pane prefHeight="150.0" prefWidth="550.0" />
+            <Pane prefHeight="150.0" prefWidth="19.0" />
+         </children>
+      </HBox>
+   </top>
+   <center>
+      <Pane prefHeight="200.0" prefWidth="200.0" styleClass="primary-color" stylesheets="@style.css" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="609.0" layoutY="49.0" text="BOOKS INFORMATION" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="29.0" />
+               </font>
+            </Label>
+            <JFXButton fx:id="searchButton" layoutX="609.0" layoutY="168.0" onAction="#onSearchButtonClicked" prefHeight="35.0" prefWidth="118.0" styleClass="setting-button" text="Search" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="19.0" />
+               </font>
+            </JFXButton>
+            <ListView fx:id="booksListView" layoutX="69.0" layoutY="308.0" prefHeight="199.0" prefWidth="1368.0">
+               <styleClass>
+                  <String fx:value="gray-color" />
+                  <String fx:value="border-black" />
+               </styleClass>
+            </ListView>
+            <TextField fx:id="searchTextField" alignment="CENTER" layoutX="756.0" layoutY="168.0" prefHeight="39.0" prefWidth="196.0" promptText="ID">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </TextField>
+            <Text fill="WHITE" layoutX="77.0" layoutY="296.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ID">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" layoutX="159.0" layoutY="295.0" strokeType="OUTSIDE" strokeWidth="0.0" text="TITLE">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" layoutX="357.0" layoutY="295.0" strokeType="OUTSIDE" strokeWidth="0.0" text="AUTHOR">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" layoutX="552.0" layoutY="294.0" strokeType="OUTSIDE" strokeWidth="0.0" text="PUBLISHER">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" layoutX="946.0" layoutY="293.0" strokeType="OUTSIDE" strokeWidth="0.0" text="PAGE_COUNT">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" layoutX="1124.0" layoutY="295.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CATEGORIES">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" layoutX="1335.0" layoutY="294.0" strokeType="OUTSIDE" strokeWidth="0.0" text="RATING">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" layoutX="742.0" layoutY="295.0" strokeType="OUTSIDE" strokeWidth="0.0" text="PUBLISHED DATE">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+   </center>
+</BorderPane>

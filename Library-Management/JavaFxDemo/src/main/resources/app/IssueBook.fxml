@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="750.0" prefWidth="1500.0" styleClass="primary-color" stylesheets="@style.css" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.IssueBookController">
+   <center>
+      <Pane prefHeight="574.0" prefWidth="1500.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label alignment="CENTER" contentDisplay="CENTER" layoutX="261.0" layoutY="44.0" prefHeight="108.0" prefWidth="373.0" stylesheets="@style.css" text="ISSUE BOOKS" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="27.0" />
+               </font>
+            </Label>
+            <JFXButton fx:id="confirmButton" layoutX="360.0" layoutY="381.0" onAction="#handleConfirmAction" prefHeight="63.0" prefWidth="187.0" styleClass="setting-button" text="Confirm" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="23.0" />
+               </font>
+            </JFXButton>
+            <Label layoutX="193.0" layoutY="137.0" prefHeight="64.0" prefWidth="155.0" text="Enter member's id" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="193.0" layoutY="192.0" prefHeight="39.0" prefWidth="155.0" text="Enter book's id" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <TextField fx:id="memberIdField" layoutX="360.0" layoutY="137.0" prefHeight="44.0" prefWidth="330.0">
+               <font>
+                  <Font size="17.0" />
+               </font></TextField>
+            <TextField fx:id="bookIdField" layoutX="360.0" layoutY="179.0" prefHeight="44.0" prefWidth="330.0">
+               <font>
+                  <Font size="17.0" />
+               </font></TextField>
+            <DatePicker fx:id="borrowedDatePicker" layoutX="357.0" layoutY="249.0" prefHeight="29.0" prefWidth="336.0" />
+            <DatePicker fx:id="dueDatePicker" layoutX="357.0" layoutY="295.0" prefHeight="29.0" prefWidth="336.0" />
+            <Label layoutX="193.0" layoutY="231.0" prefHeight="64.0" prefWidth="155.0" text="Borrowed date" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="193.0" layoutY="277.0" prefHeight="64.0" prefWidth="155.0" text="Due date" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="339.0" layoutY="341.0" prefHeight="33.0" prefWidth="217.0" text="Input all the fields above" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" contentDisplay="CENTER" layoutX="885.0" layoutY="44.0" prefHeight="108.0" prefWidth="373.0" stylesheets="@style.css" text="RETURN BOOKS" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="27.0" />
+               </font>
+            </Label>
+            <Label layoutX="792.0" layoutY="169.0" prefHeight="64.0" prefWidth="155.0" text="Enter borrow_id" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <TextField fx:id="borrowIdField" layoutX="947.0" layoutY="170.0" prefHeight="44.0" prefWidth="330.0">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </TextField>
+            <Label layoutX="792.0" layoutY="245.0" prefHeight="64.0" prefWidth="155.0" text="Enter 'Confirm'" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <TextField fx:id="confirmField" layoutX="947.0" layoutY="242.0" prefHeight="44.0" prefWidth="330.0">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </TextField>
+            <JFXButton layoutX="978.0" layoutY="381.0" onAction="#handleReturnBookAction" prefHeight="63.0" prefWidth="187.0" styleClass="setting-button" text="Confirm" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="23.0" />
+               </font>
+            </JFXButton>
+            <Line endX="28.39996337890625" endY="452.0" layoutX="729.0" layoutY="69.0" startX="28.39996337890625" startY="-1.60003662109375" stroke="WHITE" />
+         </children>
+      </Pane>
+   </center>
+   <top>
+      <HBox prefHeight="100.0" prefWidth="1500.0" BorderPane.alignment="CENTER">
+         <children>
+            <Pane prefWidth="80.0" />
+            <Pane prefHeight="150.0" prefWidth="600.0" />
+            <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="file:/C:/Users/Admin/Documents/Zalo%20Received%20Files/LiMa-System-main/LiMa-System-main/JavaFxDemo/assets/logo.png" />
+               </image>
+            </ImageView>
+            <Pane prefHeight="150.0" prefWidth="550.0" />
+            <Pane prefHeight="150.0" prefWidth="19.0" />
+         </children></HBox>
+   </top>
+   <bottom>
+      <HBox prefHeight="33.0" prefWidth="1500.0" BorderPane.alignment="CENTER">
+         <children>
+            <Pane prefHeight="60.0" prefWidth="150.0" />
+            <JFXButton fx:id="homeButton" onAction="#initialize" prefHeight="41.0" prefWidth="120.0" text="Home" textFill="WHITE">
+               <graphic>
+                  <ImageView fitHeight="76.0" fitWidth="48.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="file:/C:/Users/Admin/Documents/Zalo%20Received%20Files/LiMa-System-main/LiMa-System-main/JavaFxDemo/assets/home.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="17.0" />
+               </font>
+            </JFXButton>
+            <Pane prefHeight="100.0" prefWidth="78.0" />
+            <JFXButton fx:id="requestButton" onAction="#initialize" text="Request" textFill="WHITE">
+               <graphic>
+                  <ImageView fitHeight="76.0" fitWidth="48.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="file:/C:/Users/Admin/Documents/Zalo%20Received%20Files/LiMa-System-main/LiMa-System-main/JavaFxDemo/assets/yeucau.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="17.0" />
+               </font>
+            </JFXButton>
+            <Pane prefHeight="100.0" prefWidth="78.0" />
+            <JFXButton fx:id="informationButton" onAction="#initialize" text="Information" textFill="WHITE">
+               <graphic>
+                  <ImageView fitHeight="76.0" fitWidth="48.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="file:/C:/Users/Admin/Documents/Zalo%20Received%20Files/LiMa-System-main/LiMa-System-main/JavaFxDemo/assets/thongtin.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="17.0" />
+               </font>
+            </JFXButton>
+            <Pane prefHeight="100.0" prefWidth="78.0" />
+            <JFXButton fx:id="favouriteButton" onAction="#initialize" styleClass="selectedunder-border" text="Issue &amp; Return" textFill="WHITE">
+               <graphic>
+                  <ImageView fitHeight="76.0" fitWidth="48.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="file:/C:/Users/Admin/Documents/Zalo%20Received%20Files/LiMa-System-main/LiMa-System-main/JavaFxDemo/assets/favouritebook.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="17.0" />
+               </font>
+            </JFXButton>
+            <Pane prefHeight="100.0" prefWidth="78.0" />
+            <JFXButton fx:id="gameButton" onAction="#initialize" text="Game" textFill="WHITE">
+               <graphic>
+                  <ImageView fitHeight="76.0" fitWidth="48.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="file:/C:/Users/Admin/Documents/Zalo%20Received%20Files/LiMa-System-main/LiMa-System-main/JavaFxDemo/assets/game.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="17.0" />
+               </font>
+            </JFXButton>
+            <Pane prefHeight="100.0" prefWidth="78.0" />
+            <JFXButton fx:id="settingButton" onAction="#initialize" text="Setting" textFill="WHITE">
+               <graphic>
+                  <ImageView fitHeight="76.0" fitWidth="48.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="file:/C:/Users/Admin/Documents/Zalo%20Received%20Files/LiMa-System-main/LiMa-System-main/JavaFxDemo/assets/caidat.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="17.0" />
+               </font>
+            </JFXButton>
+         </children>
+      </HBox>
+   </bottom>
+</BorderPane>
